@@ -24,7 +24,6 @@ I turn messy spreadsheet data into clear reports businesses can act on:
 
 - 🌐 Portfolio: https://in4uworldtech.ai.studio/
 - 🛠️ Fiverr: https://www.fiverr.com/pelumibenedicts
-- 📸 Instagram: https://www.instagram.com/pelumibenedicts
 
 ### Currently
 
