@@ -1,12 +1,37 @@
-- 👋 Hi, I’m Pelumi Ogunjobi
-- 👀 I’m interested in fullstack-development
-- 🌱 I’m currently learning front-end development
-- 💞️ I’m looking to collaborate on fullstack-development
-- 📫 How to reach me @whatsapp 09032507393 
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
+# Hi, I'm Pelumi Ogunjobi 👋
 
-<!---
-benedicts2354/benedicts2354 is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+I build websites that help businesses take orders, bookings and enquiries online — and fix the ones that are not working properly.
+
+### What I do
+
+- **WordPress** — business websites, online stores and bug fixes
+- **Wix** — restaurant, e-commerce and landing-page websites
+- **Microsoft Excel** — dashboards, automation and KPI reporting
+- Open to building any website of your choice, arranged around how your business actually works
+
+### Microsoft Excel skills
+
+I turn messy spreadsheet data into clear reports businesses can act on:
+
+- **Excel dashboards** — visual summaries of sales, performance and key numbers
+- **KPI reporting** — tracking the measures that show how a business is doing
+- **Automation with Macros** — reducing repeated manual work in workbooks
+- **Formulas and data cleaning** — organising raw data so reports are accurate
+- **Data analysis and visualisation** — charts and summaries that make trends easy to see
+- **Google Sheets** — shared spreadsheets and reporting
+
+### See my work
+
+- 🌐 Portfolio: https://in4uworldtech.ai.studio/
+- 🛠️ Fiverr: https://www.fiverr.com/pelumibenedicts
+- 📸 Instagram: https://www.instagram.com/pelumibenedicts
+
+### Currently
+
+- Final-year Computer Science student
+- Building my skills in full-stack development
+- Working with clients worldwide
+
+---
+
+*Have a website to build or fix? Reach me through my portfolio or Fiverr above.*
